@@ -1,6 +1,4 @@
-Welcome to the ergotime wiki!
-
-ergotime is a time tracking software suite
+Ergotime is a time tracking software suite
 
 ergotime is built up with
 - a client running on your computer
